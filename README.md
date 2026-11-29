@@ -6,7 +6,7 @@ A fast, single-file 3D jetski runner. Weave between tropical islands, launch off
 
 ## Play in your browser
 
-**[Play Jetski Rush](https://Radit-smpaha.github.io/jetski-rush/)** — no install, no server, no external assets. Just open the link in a modern desktop or mobile browser.
+**[Play Jetski Rush](https://radit-smpaha.github.io/jetski-rush/)** — no install, no server, no external assets. Just open the link in a modern desktop or mobile browser.
 
 ## Download for Windows
 
